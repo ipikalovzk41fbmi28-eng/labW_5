@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Пошук статей у Wikipedia через API. Лабораторна робота №5.">
+    <title>Пошук Wikipedia | Лабораторна №5</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>Пошук у Wikipedia REST API</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="wiki-input" placeholder="Введіть назву статті англійською (наприклад: JavaScript, Kyiv)..." class="search-field">
+                <button id="search-btn" class="btn">Знайти статтю</button>
+            </div>
+        </section>
+
+        <section class="result-section">
+            <div id="error-message" class="error-box hidden"></div>
+            <div id="wiki-result" class="card hidden"></div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026. Інтеграція із зовнішнім API.</p>
+        </div>
+    </footer>
+</body>
+</html>
